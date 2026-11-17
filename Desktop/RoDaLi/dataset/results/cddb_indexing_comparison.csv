@@ -1,0 +1,5 @@
+Algorithm,Candidate Pairs,Execution Time (s),Reduction Ratio (%)
+Blocking,45612,0.0103,99.53
+SortedNeighborhood,47745,0.0194,99.51
+QGramIndexing,51640,0.9145,99.47
+Combined,53672,0.8804,99.45
