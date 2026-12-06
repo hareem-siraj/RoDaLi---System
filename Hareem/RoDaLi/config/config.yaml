@@ -1,0 +1,135 @@
+
+project:
+  name: RoDaLi
+  version: 1.0
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  logs: logs
+
+datasets:
+  dataset1:
+    name: freeDB_9763
+    file: dataset1_cddb.tsv
+    format: tsv
+    delimiter: "\t"
+    encoding: utf-8
+    expected_records: 9763
+    record_id_prefix: DS1
+
+    schema:
+      fields:
+        artist:
+          source: artist
+          type: text
+          role: entity_name
+
+        category:
+          source: category
+          type: text
+
+        genre:
+          source: genre
+          type: text
+
+        title:
+          source: title
+          type: text
+          role: entity_description
+
+        tracks:
+          source: tracks
+          type: list
+          item_type: text
+          separator: "|"
+
+        year:
+          source: year
+          type: year
+          min_year: 1900
+          max_year: 2026
+
+        id:
+          source: id
+          type: identifier
+  dataset2:
+    name: freeDB_1000_dirty
+    file: dataset2_dirty.xml
+    format: xml
+    encoding: utf-8
+    expected_records: 1000
+    record_element: disc
+    record_id_prefix: DS2
+
+    schema:
+      fields:
+        did:
+          source: did
+          type: identifier
+
+        artist:
+          source: artist
+          type: text
+          role: entity_name
+          repeated_source: artist_values
+
+        title:
+          source: dtitle
+          type: text
+          role: entity_description
+          repeated_source: dtitle_values
+
+        genre:
+          source: genre
+          type: text
+
+        year:
+          source: year
+          type: year
+          min_year: 1900
+          max_year: 2026
+
+        cdextra:
+          source: cdextra
+          type: text
+          repeated_source: cdextra_values
+
+        tracks:
+          source: tracks
+          type: list
+          item_type: text
+
+ingestion:
+  output_format: json
+
+preprocessing:
+  normalize_whitespace: true
+  normalize_case: true
+  decode_entities: true
+  repair_encoding: true
+  normalize_missing: true
+
+
+matching:
+  candidate_generation:
+    rules:
+      - name: exact_artist
+        type: exact
+        field: artist_normalized
+
+      - name: artist_prefix
+        type: prefix
+        field: artist_normalized
+        length: 2
+
+      - name: artist_tokens
+        type: token
+        field: artist_normalized
+        min_token_length: 3
+
+      - name: title_tokens
+        type: token
+        field: title_normalized
+        min_token_length: 3

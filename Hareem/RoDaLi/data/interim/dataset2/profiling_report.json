@@ -1,0 +1,90 @@
+{
+    "dataset": "Dataset 2 - freeDB 1000 dirty",
+    "overview": {
+        "record_count": 1000,
+        "column_count": 7,
+        "duplicate_record_count": 10
+    },
+    "columns": {
+        "did": {
+            "data_type": "str",
+            "missing_count": 55,
+            "missing_percentage": 5.5,
+            "unique_values": 558
+        },
+        "artist": {
+            "data_type": "str",
+            "missing_count": 63,
+            "missing_percentage": 6.3,
+            "unique_values": 533
+        },
+        "dtitle": {
+            "data_type": "str",
+            "missing_count": 45,
+            "missing_percentage": 4.5,
+            "unique_values": 596
+        },
+        "genre": {
+            "data_type": "str",
+            "missing_count": 369,
+            "missing_percentage": 36.9,
+            "unique_values": 121
+        },
+        "year": {
+            "data_type": "str",
+            "missing_count": 477,
+            "missing_percentage": 47.7,
+            "unique_values": 66
+        },
+        "cdextra": {
+            "data_type": "str",
+            "missing_count": 615,
+            "missing_percentage": 61.5,
+            "unique_values": 231
+        },
+        "tracks": {
+            "data_type": "object",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 983
+        }
+    },
+    "identifier": {
+        "column": "did",
+        "missing_count": 55,
+        "duplicate_id_count": 387
+    },
+    "tracks": {
+        "minimum_tracks": 6,
+        "maximum_tracks": 47,
+        "average_tracks": 12.11,
+        "zero_track_records": 0
+    },
+    "text_lengths": {
+        "artist": {
+            "minimum": 2,
+            "maximum": 46,
+            "average": 11.39
+        },
+        "dtitle": {
+            "minimum": 2,
+            "maximum": 88,
+            "average": 18.61
+        },
+        "genre": {
+            "minimum": 1,
+            "maximum": 22,
+            "average": 6.34
+        },
+        "year": {
+            "minimum": 2,
+            "maximum": 5,
+            "average": 3.94
+        },
+        "cdextra": {
+            "minimum": 2,
+            "maximum": 243,
+            "average": 23.59
+        }
+    }
+}

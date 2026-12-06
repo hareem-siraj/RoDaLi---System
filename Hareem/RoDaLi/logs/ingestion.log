@@ -1,0 +1,26 @@
+2026-11-17 10:01:21,933 | INFO | Starting Dataset 1 ingestion
+2026-11-17 10:01:26,677 | INFO | Dataset 1 ingestion completed: 9763 records
+2026-11-17 10:01:26,677 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset1/dataset1.parquet
+2026-11-17 10:01:26,681 | INFO | Ingestion process completed.
+2026-11-17 10:02:08,675 | INFO | Starting Dataset 2 ingestion
+2026-11-17 10:02:08,876 | INFO | Dataset 2 ingestion completed: 1000 records
+2026-11-17 10:02:08,877 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset2/dataset2.parquet
+2026-11-17 10:02:08,890 | INFO | Ingestion process completed.
+2026-11-17 11:58:02,359 | INFO | Starting Dataset 1 ingestion
+2026-11-17 11:58:02,854 | INFO | Dataset 1 ingestion completed: 9763 records
+2026-11-17 11:58:02,855 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset1/dataset1.json
+2026-11-17 11:58:02,890 | INFO | Starting Dataset 2 ingestion
+2026-11-17 11:58:03,175 | INFO | Dataset 2 ingestion completed: 1000 records
+2026-11-17 11:58:03,175 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset2/dataset2.json
+2026-11-17 11:58:03,192 | INFO | Ingestion process completed.
+2026-11-17 12:00:22,635 | INFO | Starting Dataset 1 ingestion
+2026-11-17 12:00:23,029 | INFO | Dataset 1 ingestion completed: 9763 records
+2026-11-17 12:00:23,029 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset1/dataset1.json
+2026-11-17 12:00:23,038 | INFO | Starting Dataset 2 ingestion
+2026-11-17 12:00:23,327 | INFO | Dataset 2 ingestion completed: 1000 records
+2026-11-17 12:00:23,327 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset2/dataset2.json
+2026-11-17 12:00:23,356 | INFO | Ingestion process completed.
+2026-11-17 16:58:18,446 | INFO | Starting Dataset 2 ingestion
+2026-11-17 16:58:18,722 | INFO | Dataset 2 ingestion completed: 1000 records
+2026-11-17 16:58:18,723 | INFO | Output saved to: /Users/hareemsiraj/Desktop/RoDaLi/data/interim/dataset2/dataset2.json
+2026-11-17 16:58:18,750 | INFO | Ingestion process completed.

@@ -1,0 +1,7 @@
+pandas
+numpy
+PyYAML
+lxml
+pyarrow
+pytest
+rapidfuzz
