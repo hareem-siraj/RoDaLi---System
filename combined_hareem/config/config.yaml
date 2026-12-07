@@ -1,0 +1,24 @@
+project:
+  name: RoDaLi
+  version: 1.0
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  ground_truth: data/ground_truth
+  logs: logs
+
+datasets:
+  dataset1:
+    file: dataset1_cddb.tsv
+    encoding: utf-8
+    delimiter: "\t"
+    expected_records: 3300
+    columns: []
+
+  dataset2:
+    file: dataset2_dirty.xml
+    encoding: utf-8
+    record_element: disc
+    expected_records: 500
