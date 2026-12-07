@@ -1,0 +1,109 @@
+{
+    "dataset": "dataset1",
+    "overview": {
+        "rows": 9763,
+        "columns": 7,
+        "column_names": [
+            "artist",
+            "category",
+            "genre",
+            "title",
+            "tracks",
+            "year",
+            "id"
+        ],
+        "data_types": {
+            "artist": "string",
+            "category": "string",
+            "genre": "string",
+            "title": "string",
+            "tracks": "string",
+            "year": "string",
+            "id": "string"
+        },
+        "memory_usage_mb": 4.62,
+        "duplicate_record_count": 0
+    },
+    "columns": {
+        "artist": {
+            "data_type": "string",
+            "missing_count": 1,
+            "missing_percentage": 0.01,
+            "unique_values": 7397
+        },
+        "category": {
+            "data_type": "string",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 28
+        },
+        "genre": {
+            "data_type": "string",
+            "missing_count": 3388,
+            "missing_percentage": 34.7,
+            "unique_values": 597
+        },
+        "title": {
+            "data_type": "string",
+            "missing_count": 8,
+            "missing_percentage": 0.08,
+            "unique_values": 9454
+        },
+        "tracks": {
+            "data_type": "string",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 9707
+        },
+        "year": {
+            "data_type": "string",
+            "missing_count": 4532,
+            "missing_percentage": 46.42,
+            "unique_values": 101
+        },
+        "id": {
+            "data_type": "string",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 9763
+        }
+    },
+    "identifier": {
+        "column": "id",
+        "missing_count": 0,
+        "duplicate_id_count": 0
+    },
+    "tracks": {
+        "minimum_tracks": 1,
+        "maximum_tracks": 99,
+        "average_tracks": 13.23,
+        "zero_track_records": 0
+    },
+    "text_lengths": {
+        "artist": {
+            "minimum": 1,
+            "maximum": 118,
+            "average": 13.8
+        },
+        "category": {
+            "minimum": 4,
+            "maximum": 54,
+            "average": 4.83
+        },
+        "genre": {
+            "minimum": 3,
+            "maximum": 68,
+            "average": 6.64
+        },
+        "title": {
+            "minimum": 1,
+            "maximum": 215,
+            "average": 20.07
+        },
+        "year": {
+            "minimum": 2,
+            "maximum": 68,
+            "average": 4.1
+        }
+    }
+}
