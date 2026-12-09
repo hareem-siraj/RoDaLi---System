@@ -2,3 +2,4 @@ pandas
 lxml
 PyYAML
 pytest
+groq
